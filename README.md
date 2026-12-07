@@ -1,2 +1,1 @@
-# lojinha
-SEJA bem vindo 
+
